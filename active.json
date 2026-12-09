@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T08:43:58Z",
+  "updated_at": "2026-12-09T08:04:45Z",
   "source": "https://searx.space/data/instances.json",
   "check_endpoint": "/search?q=example&format=json",
   "criteria": "HTTP 200, valid SearXNG JSON with results key, no 403/429 or other errors",
